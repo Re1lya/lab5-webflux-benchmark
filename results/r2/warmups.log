@@ -1,0 +1,2 @@
+flux-warmup summary = 172594 in 00:02:00 = 1434.9/s Avg:    66 Min:     1 Max:  1481 Err:     0 (0.00%)
+aop-warmup summary = 129670 in 00:02:00 = 1078.7/s Avg:    88 Min:     1 Max:  1052 Err:     0 (0.00%)

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>实验五 JMeter HTML 报告</title>
+<style>
+body { font: 14px/1.6 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; margin: 24px; color: #222; }
+table { border-collapse: collapse; } th, td { border-bottom: 1px solid #ddd; padding: 6px 10px; text-align: center; }
+th { background: #f4f4f4; } p { max-width: 860px; }
+</style></head><body>
+<h2>实验五 JMeter HTML 报告</h2>
+<p>由 JMeter 5.6.3 的报告生成器（<code>jmeter -g</code>）生成。每份只包含该测试统计区间（第 60～240 秒）内开始的请求，
+与实验报告的统计口径相同；下表的吞吐量与响应时间取自 <code>results/统计与图表/jtl-summary-*.csv</code>。完整的原始数据见各测试目录的
+<code>samples.jtl.gz</code>。</p>
+<table><tr><th>测试</th><th>实现</th><th>操作</th><th>线程</th><th>吞吐（次/秒）</th><th>平均（ms）</th><th>P95（ms）</th><th>P99（ms）</th><th>HTML 报告</th></tr>
+<tr><td>第 1 轮</td><td>Spring MVC + JPA</td><td>查询</td><td>100</td><td>1,468</td><td>68.0</td><td>149</td><td>329</td><td><a href='r1/aop-t100/index.html'>打开</a></td></tr>
+<tr><td>第 1 轮</td><td>Spring WebFlux + R2DBC</td><td>查询</td><td>100</td><td>1,714</td><td>58.3</td><td>119</td><td>201</td><td><a href='r1/flux-t100/index.html'>打开</a></td></tr>
+<tr><td>第 1 轮</td><td>Spring MVC + JPA</td><td>查询</td><td>400</td><td>1,372</td><td>291.5</td><td>806</td><td>1248</td><td><a href='r1/aop-t400/index.html'>打开</a></td></tr>
+<tr><td>第 1 轮</td><td>Spring WebFlux + R2DBC</td><td>查询</td><td>400</td><td>1,529</td><td>261.6</td><td>382</td><td>492</td><td><a href='r1/flux-t400/index.html'>打开</a></td></tr>
+<tr><td>第 1 轮</td><td>Spring MVC + JPA</td><td>查询</td><td>1600</td><td>1,201</td><td>1331.7</td><td>1958</td><td>2454</td><td><a href='r1/aop-t1600/index.html'>打开</a></td></tr>
+<tr><td>第 1 轮</td><td>Spring WebFlux + R2DBC</td><td>查询</td><td>1600</td><td>1,513</td><td>1058.1</td><td>1307</td><td>1491</td><td><a href='r1/flux-t1600/index.html'>打开</a></td></tr>
+</table></body></html>

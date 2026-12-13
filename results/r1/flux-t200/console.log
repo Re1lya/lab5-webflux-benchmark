@@ -1,0 +1,27 @@
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+WARN StatusConsoleListener The use of package scanning to locate plugins is deprecated and will be removed in a future release
+Creating summariser <summary>
+Created the tree successfully using ReadProduct.jmx
+Starting standalone test @ 2026 Dec 13 14:03:17 CST (1797141797798)
+Waiting for possible Shutdown/StopTestNow/HeapDump/ThreadDump message on port 4445
+summary +  17892 in 00:00:12 = 1475.0/s Avg:    40 Min:     1 Max:   394 Err:     0 (0.00%) Active: 122 Started: 122 Finished: 0
+summary +  48001 in 00:00:30 = 1600.1/s Avg:   118 Min:     7 Max:   721 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary =  65893 in 00:00:42 = 1564.1/s Avg:    97 Min:     1 Max:   721 Err:     0 (0.00%)
+summary +  49809 in 00:00:30 = 1660.3/s Avg:   120 Min:    29 Max:   933 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 115702 in 00:01:12 = 1604.1/s Avg:   107 Min:     1 Max:   933 Err:     0 (0.00%)
+summary +  47997 in 00:00:30 = 1599.9/s Avg:   124 Min:    25 Max:  1123 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 163699 in 00:01:42 = 1602.9/s Avg:   112 Min:     1 Max:  1123 Err:     0 (0.00%)
+summary +  46424 in 00:00:30 = 1547.4/s Avg:   129 Min:    30 Max:  1052 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 210123 in 00:02:12 = 1590.3/s Avg:   116 Min:     1 Max:  1123 Err:     0 (0.00%)
+summary +  50094 in 00:00:30 = 1667.6/s Avg:   119 Min:    26 Max:   809 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 260217 in 00:02:42 = 1604.6/s Avg:   116 Min:     1 Max:  1123 Err:     0 (0.00%)
+summary +  47139 in 00:00:30 = 1573.4/s Avg:   127 Min:    28 Max:   968 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 307356 in 00:03:12 = 1599.7/s Avg:   118 Min:     1 Max:  1123 Err:     0 (0.00%)
+summary +  43238 in 00:00:30 = 1441.2/s Avg:   138 Min:    30 Max:   966 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+summary = 350594 in 00:03:42 = 1578.3/s Avg:   120 Min:     1 Max:  1123 Err:     0 (0.00%)
+summary +  29403 in 00:00:18 = 1608.7/s Avg:   124 Min:     5 Max:   858 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+summary = 379997 in 00:04:00 = 1580.6/s Avg:   121 Min:     1 Max:  1123 Err:     0 (0.00%)
+Tidying up ...    @ 2026 Dec 13 14:07:18 CST (1797142038279)
+... end of run
