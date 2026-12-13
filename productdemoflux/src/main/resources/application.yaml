@@ -1,0 +1,50 @@
+# 与 productdemoaop 的 application.yaml 对应：同一数据库、同样的连接池上限、日志级别和监控端点。
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,prometheus"
+  endpoint:
+    env:
+      show-values: never
+    health:
+      show-details: never
+  prometheus:
+    metrics:
+      export:
+        enabled: true
+
+spring:
+  r2dbc:
+    #数据库服务器url（R2DBC 的 MySQL 驱动）
+    url: r2dbc:mysql://mysql:3306/oomall_demo?serverZoneId=Asia/Shanghai
+    #数据库服务器用户名和密码
+    username: demouser
+    password: ${DB_PASSWORD:}
+    #数据库连接池（r2dbc-pool），与 Druid 的设置对应
+    pool:
+      #初始化时建立的连接个数（druid initial-size）
+      initial-size: 3
+      #最小空闲连接数（druid min-idle）
+      min-idle: 3
+      #最大连接池数量（druid max-active）
+      max-size: 100
+      #获取连接时最大等待时间（druid max-wait 60000 毫秒）
+      max-acquire-time: 60s
+      validation-query: select 1
+  jackson:
+    #JSON的时间数据的时区
+    time-zone: GMT+8
+  application:
+    name: ProductDemoFlux
+  messages:
+    basename: "i18n/messages"
+    fallback-to-system-locale: false
+    encoding: UTF-8
+
+server:
+  port: 8080
+
+logging:
+  level:
+    cn.edu.xmu.javaee: debug
