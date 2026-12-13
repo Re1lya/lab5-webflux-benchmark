@@ -1,0 +1,16 @@
+# 追加到 CDWY4 /root/prometheus/prometheus.yml 的 scrape_configs 下（全局为老师 11-19 要求的每 1 秒采集、每 2 秒计算）。
+# 实验五：商品查询，两种实现轮流运行在 CDWY1 的 8080 端口。
+# 指标自带 application（ProductDemoAOP / ProductDemoFlux）和 impl（mvc-jpa / webflux-r2dbc）标签。
+# 与实验四相同，应用每 2 秒抓取一次、超时 2 秒，避免压测时缺数据；节点指标仍是全局的每 1 秒。
+  - job_name: lab5-app
+    metrics_path: /actuator/prometheus
+    scrape_interval: 2s
+    scrape_timeout: 2s
+    static_configs:
+      - targets: ["172.31.1.202:8080"]
+  # MySQL 8.0（CDWY5）的运行指标：mysqld-exporter
+  - job_name: lab5-mysql
+    scrape_interval: 2s
+    scrape_timeout: 2s
+    static_configs:
+      - targets: ["172.31.13.151:9104"]
